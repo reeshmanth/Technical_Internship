@@ -178,9 +178,9 @@ Navigate through the **five dashboard pages** to analyze:
 
 ## 👨‍💻 Author
 
-**K. Avinash**  
-B.Tech – Artificial Intelligence and Data Science  
-Vasireddy Venkatadri Institute of Technology  
+**Reeshmanth Chowdary D**  
+B.Tech – CSE
+KL University 
 
 📅 March 2025  
 
